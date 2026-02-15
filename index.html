@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CineFlow Creator Registration</title>
+  </head>
+  <body>
+    <header>
+      <h1>Join the CineFlow Creator Program</h1>
+    </header>
+
+    <main>
+      <section id="promo">
+        <h2>Welcome Video</h2>
+        <video poster="poster.jpeg" controls width="400">
+          <source src="promotion-video.mp4" type="video/mp4" />
+          <source src="promotion-video.webm" type="video/webm" />
+          <source src="promotion-video.Ogg" type="video/Ogg" />
+          Your browser does not support the video Tag.
+        </video>
+
+        <h2>HelpfulTips.</h2>
+        <audio controls>
+          <source src="helpfultips.mp3" type="audio/mpeg" />
+          This browser does not support the audio Tag.
+        </audio>
+      </section>
+
+      <section id="registration">
+        
+        <form
+          action="/submit-registration"
+          method="POST"
+          enctype="multipart/form-data"
+        >
+          <fieldset>
+            <legend>Personal Information</legend>
+            <label for="full-name">Full Name:</label>
+            <input
+              type="text"
+              id="full-name"
+              name="full-name"
+              placeholder="eg., Jane Doe."
+              required
+            />
+            <br /><br />
+            <label for="user.name">Username:</label>
+            <input
+              type="text"
+              id="user.name"
+              name="user.name"
+              pattern="regexp"
+              placeholder="Numbers and Letters only."
+              required
+            />
+            <br /><br />
+            <label for="email">Enter Email Adress:</label>
+            <input
+              type="text"
+              id="email"
+              name="email"
+              placeholder="eg., janedoe@gmail.com."
+              required
+            />
+            <br /><br />
+            <label for="password">Enter Password:</label>
+            <input
+              type="password"
+              name="passsword"
+              id="password"
+              required
+              minlength="8"
+              placeholder="Minimum 8 Characters."
+            />
+            <br /><br />
+            <label for="dob">Date of Birth:</label>
+            <input
+              type="date"
+              id="dob"
+              name="dob"
+              required
+              max="2008-12-31"
+              required
+            />
+          </fieldset>
+
+          <fieldset>
+            <legend>Channel Details</legend>
+            <label for="uploads">
+              Expected Weekly Upload Volume (0-10 Videos Weekly)
+            </label>
+            <input 
+            type="range" 
+            min="0" 
+            max="10" 
+            id="uploads" 
+            name="uploads" 
+            />
+            <br><br>
+            <label for="pfp"> Upload Profile Picture</label>
+            <input 
+            type="file" 
+            id="pfp" 
+            name="pfp"
+            accept=".jpg, .png"
+            required
+            >
+            <br><br>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit">Register Account</button>
+            <button type="reset">Clear Form</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
